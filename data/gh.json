@@ -3,7 +3,7 @@
     "login": "Sud0x67",
     "avatar_url": "https://avatars.githubusercontent.com/u/18216229?v=4",
     "public_repos": 86,
-    "followers": 9,
+    "followers": 10,
     "created_at": "2016-04-01T15:46:00Z"
   },
   "repos": [
@@ -32,6 +32,14 @@
       "pushed_at": "2021-05-07T08:07:57Z"
     },
     {
+      "name": "langgraph4flink_examples",
+      "html_url": "https://github.com/Sud0x67/langgraph4flink_examples",
+      "description": "Runnable LangGraph workflows on PyFlink with Flink managed-state and PostgreSQL checkpointers.",
+      "language": "Python",
+      "stargazers_count": 2,
+      "pushed_at": "2026-12-05T09:18:41Z"
+    },
+    {
       "name": "nowcoder_community",
       "html_url": "https://github.com/Sud0x67/nowcoder_community",
       "description": "一个适合入门的java web项目使用了Spring, Spring MVC, Mybatis, Redis, elastic Search 等",
@@ -40,21 +48,13 @@
       "pushed_at": "2022-04-10T04:04:42Z"
     },
     {
-      "name": "agent-patterns-lab",
-      "html_url": "https://github.com/Sud0x67/agent-patterns-lab",
-      "description": "implements of different agent patterns and mini evaluation on them.",
+      "name": "lg-flink-state-saver",
+      "html_url": "https://github.com/Sud0x67/lg-flink-state-saver",
+      "description": "LangGraph and LangChain agents on PyFlink with managed keyed state checkpoints",
       "language": "Python",
       "stargazers_count": 1,
-      "pushed_at": "2026-05-26T17:06:21Z"
-    },
-    {
-      "name": "Data_Structure",
-      "html_url": "https://github.com/Sud0x67/Data_Structure",
-      "description": "严蔚敏 数据结构 c语言实现版",
-      "language": "C",
-      "stargazers_count": 1,
-      "pushed_at": "2019-04-29T10:14:28Z"
+      "pushed_at": "2026-12-04T17:19:59Z"
     }
   ],
-  "generated_at": "2026-12-04T03:06:16Z"
+  "generated_at": "2026-12-05T10:37:23Z"
 }
